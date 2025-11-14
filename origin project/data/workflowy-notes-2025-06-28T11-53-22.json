@@ -1,0 +1,1119 @@
+[
+  {
+    "id": 1,
+    "text": "Scaffold",
+    "children": [
+      {
+        "id": 2,
+        "text": "floatingActionButton",
+        "children": [],
+        "collapsed": true,
+        "parentId": 1
+      },
+      {
+        "id": 3,
+        "text": "body",
+        "children": [],
+        "collapsed": true,
+        "parentId": 1
+      },
+      {
+        "id": 4,
+        "text": "appbar",
+        "children": [
+          {
+            "id": 5,
+            "text": "actions: [\n  IconButton(\n    icon: Icon(Icons.settings),",
+            "children": [],
+            "collapsed": true,
+            "parentId": 4
+          }
+        ],
+        "collapsed": true,
+        "parentId": 1
+      }
+    ],
+    "collapsed": true,
+    "parentId": null
+  },
+  {
+    "id": 6,
+    "text": "interface",
+    "children": [
+      {
+        "id": 7,
+        "text": "center",
+        "children": [
+          {
+            "id": 8,
+            "text": "child → Widget",
+            "children": [],
+            "collapsed": true,
+            "parentId": 7
+          }
+        ],
+        "collapsed": true,
+        "parentId": 6
+      },
+      {
+        "id": 9,
+        "text": "Column",
+        "children": [
+          {
+            "id": 10,
+            "text": "children → List<Widget>",
+            "children": [],
+            "collapsed": true,
+            "parentId": 9
+          },
+          {
+            "id": 11,
+            "text": "mainAxisAlignment → MainAxisAlignment.",
+            "children": [],
+            "collapsed": true,
+            "parentId": 9
+          },
+          {
+            "id": 12,
+            "text": "crossAxisAlignment → CrossAxisAlignment.",
+            "children": [],
+            "collapsed": true,
+            "parentId": 9
+          }
+        ],
+        "collapsed": true,
+        "parentId": 6
+      },
+      {
+        "id": 13,
+        "text": "Container",
+        "children": [
+          {
+            "id": 14,
+            "text": "alignment → Alignment.",
+            "children": [],
+            "collapsed": true,
+            "parentId": 13
+          },
+          {
+            "id": 15,
+            "text": "child → Widget",
+            "children": [],
+            "collapsed": true,
+            "parentId": 13
+          },
+          {
+            "id": 16,
+            "text": "color → Color ♠",
+            "children": [],
+            "collapsed": true,
+            "parentId": 13
+          },
+          {
+            "id": 17,
+            "text": "decoration → BoxDecoration",
+            "children": [
+              {
+                "id": 18,
+                "text": "color → Color ♠",
+                "children": [],
+                "collapsed": true,
+                "parentId": 17
+              },
+              {
+                "id": 19,
+                "text": "border → Border.all(color: , width: )",
+                "children": [],
+                "collapsed": true,
+                "parentId": 17
+              },
+              {
+                "id": 20,
+                "text": "borderRadius → BorderRadius. ♦",
+                "children": [],
+                "collapsed": true,
+                "parentId": 17
+              },
+              {
+                "id": 21,
+                "text": "shape → BoxShape. ♦",
+                "children": [],
+                "collapsed": true,
+                "parentId": 17
+              }
+            ],
+            "collapsed": true,
+            "parentId": 13
+          },
+          {
+            "id": 22,
+            "text": "height → double",
+            "children": [],
+            "collapsed": true,
+            "parentId": 13
+          },
+          {
+            "id": 23,
+            "text": "margin → EdgeInsets.",
+            "children": [],
+            "collapsed": true,
+            "parentId": 13
+          },
+          {
+            "id": 24,
+            "text": "padding → EdgeInsets.",
+            "children": [],
+            "collapsed": true,
+            "parentId": 13
+          },
+          {
+            "id": 25,
+            "text": "transform → Matrix4.",
+            "children": [],
+            "collapsed": true,
+            "parentId": 13
+          },
+          {
+            "id": 26,
+            "text": "width → double",
+            "children": [],
+            "collapsed": true,
+            "parentId": 13
+          }
+        ],
+        "collapsed": true,
+        "parentId": 6
+      },
+      {
+        "id": 27,
+        "text": "ElevatedButton",
+        "children": [
+          {
+            "id": 28,
+            "text": "child → Widget",
+            "children": [],
+            "collapsed": true,
+            "parentId": 27
+          },
+          {
+            "id": 29,
+            "text": "onPressed → (){}",
+            "children": [],
+            "collapsed": true,
+            "parentId": 27
+          },
+          {
+            "id": 30,
+            "text": "style → ButtonStyle",
+            "children": [
+              {
+                "id": 31,
+                "text": "backgroundColor: MaterialStateProperty.all(Colors.orange)",
+                "children": [],
+                "collapsed": true,
+                "parentId": 30
+              },
+              {
+                "id": 32,
+                "text": "foregroundColor → MaterialStateProperty.all(Color)",
+                "children": [],
+                "collapsed": true,
+                "parentId": 30
+              },
+              {
+                "id": 33,
+                "text": "padding: MaterialStateProperty.all(EdgeInsets.all(40))",
+                "children": [],
+                "collapsed": true,
+                "parentId": 30
+              },
+              {
+                "id": 34,
+                "text": "shape: MaterialStateProperty.all(RoundedRectangleBorder(borderRadius: BorderRadius.circular(25)))",
+                "children": [],
+                "collapsed": true,
+                "parentId": 30
+              }
+            ],
+            "collapsed": true,
+            "parentId": 27
+          }
+        ],
+        "collapsed": true,
+        "parentId": 6
+      },
+      {
+        "id": 35,
+        "text": "Expanded",
+        "children": [
+          {
+            "id": 36,
+            "text": "child → Widget",
+            "children": [],
+            "collapsed": true,
+            "parentId": 35
+          },
+          {
+            "id": 37,
+            "text": "flex → int",
+            "children": [],
+            "collapsed": true,
+            "parentId": 35
+          }
+        ],
+        "collapsed": true,
+        "parentId": 6
+      },
+      {
+        "id": 38,
+        "text": "Icon",
+        "children": [
+          {
+            "id": 39,
+            "text": "Icons.favorite",
+            "children": [],
+            "collapsed": true,
+            "parentId": 38
+          },
+          {
+            "id": 40,
+            "text": "color: Colors.pink",
+            "children": [],
+            "collapsed": true,
+            "parentId": 38
+          },
+          {
+            "id": 41,
+            "text": "size: 24.9",
+            "children": [],
+            "collapsed": true,
+            "parentId": 38
+          }
+        ],
+        "collapsed": true,
+        "parentId": 6
+      },
+      {
+        "id": 42,
+        "text": "IconButton",
+        "children": [
+          {
+            "id": 43,
+            "text": "icon: const Icon(Icons.add)",
+            "children": [],
+            "collapsed": true,
+            "parentId": 42
+          },
+          {
+            "id": 44,
+            "text": "onPressed: (){}",
+            "children": [],
+            "collapsed": true,
+            "parentId": 42
+          }
+        ],
+        "collapsed": true,
+        "parentId": 6
+      },
+      {
+        "id": 45,
+        "text": "MaterialApp disable at lhmer",
+        "children": [
+          {
+            "id": 46,
+            "text": "debugShowCheckedModeBanner → bool",
+            "children": [],
+            "collapsed": true,
+            "parentId": 45
+          },
+          {
+            "id": 47,
+            "text": "home → Widget",
+            "children": [],
+            "collapsed": true,
+            "parentId": 45
+          }
+        ],
+        "collapsed": true,
+        "parentId": 6
+      },
+      {
+        "id": 48,
+        "text": "Padding",
+        "children": [
+          {
+            "id": 49,
+            "text": "child → Widget",
+            "children": [],
+            "collapsed": true,
+            "parentId": 48
+          },
+          {
+            "id": 50,
+            "text": "padding → EdgeInsets.",
+            "children": [],
+            "collapsed": true,
+            "parentId": 48
+          }
+        ],
+        "collapsed": true,
+        "parentId": 6
+      },
+      {
+        "id": 51,
+        "text": "Row",
+        "children": [
+          {
+            "id": 52,
+            "text": "children → List<Widget>",
+            "children": [],
+            "collapsed": true,
+            "parentId": 51
+          },
+          {
+            "id": 53,
+            "text": "mainAxisAlignment → MainAxisAlignment.",
+            "children": [],
+            "collapsed": true,
+            "parentId": 51
+          },
+          {
+            "id": 54,
+            "text": "crossAxisAlignment → CrossAxisAlignment.",
+            "children": [],
+            "collapsed": true,
+            "parentId": 51
+          }
+        ],
+        "collapsed": true,
+        "parentId": 6
+      },
+      {
+        "id": 55,
+        "text": "SingleChildScrollView",
+        "children": [
+          {
+            "id": 56,
+            "text": "child → Widget",
+            "children": [],
+            "collapsed": true,
+            "parentId": 55
+          },
+          {
+            "id": 57,
+            "text": "padding → EdgeInsets.",
+            "children": [],
+            "collapsed": true,
+            "parentId": 55
+          }
+        ],
+        "collapsed": true,
+        "parentId": 6
+      },
+      {
+        "id": 58,
+        "text": "SizedBox",
+        "children": [
+          {
+            "id": 59,
+            "text": "child → Widget",
+            "children": [],
+            "collapsed": true,
+            "parentId": 58
+          },
+          {
+            "id": 60,
+            "text": "height → double",
+            "children": [],
+            "collapsed": true,
+            "parentId": 58
+          },
+          {
+            "id": 61,
+            "text": "width → double",
+            "children": [],
+            "collapsed": true,
+            "parentId": 58
+          }
+        ],
+        "collapsed": true,
+        "parentId": 6
+      },
+      {
+        "id": 62,
+        "text": "Stack",
+        "children": [
+          {
+            "id": 63,
+            "text": "7otou fi cpintainre bech tchouf 7doud",
+            "children": [],
+            "collapsed": true,
+            "parentId": 62
+          },
+          {
+            "id": 64,
+            "text": "children → List<Widget>",
+            "children": [],
+            "collapsed": true,
+            "parentId": 62
+          },
+          {
+            "id": 65,
+            "text": "Positioned",
+            "children": [
+              {
+                "id": 66,
+                "text": "child → Widget",
+                "children": [],
+                "collapsed": true,
+                "parentId": 65
+              },
+              {
+                "id": 67,
+                "text": "left → double",
+                "children": [],
+                "collapsed": true,
+                "parentId": 65
+              },
+              {
+                "id": 68,
+                "text": "right → double",
+                "children": [],
+                "collapsed": true,
+                "parentId": 65
+              },
+              {
+                "id": 69,
+                "text": "top → double",
+                "children": [],
+                "collapsed": true,
+                "parentId": 65
+              },
+              {
+                "id": 70,
+                "text": "bottom → double",
+                "children": [],
+                "collapsed": true,
+                "parentId": 65
+              },
+              {
+                "id": 71,
+                "text": "width → double",
+                "children": [],
+                "collapsed": true,
+                "parentId": 65
+              },
+              {
+                "id": 72,
+                "text": "height → double",
+                "children": [],
+                "collapsed": true,
+                "parentId": 65
+              }
+            ],
+            "collapsed": true,
+            "parentId": 62
+          }
+        ],
+        "collapsed": true,
+        "parentId": 6
+      },
+      {
+        "id": 73,
+        "text": "Text(\"data\"",
+        "children": [
+          {
+            "id": 74,
+            "text": "textDirection → TextDirection",
+            "children": [],
+            "collapsed": true,
+            "parentId": 73
+          },
+          {
+            "id": 75,
+            "text": "textAlign → TextAlign",
+            "children": [],
+            "collapsed": true,
+            "parentId": 73
+          },
+          {
+            "id": 76,
+            "text": "overflow → TextOverflow",
+            "children": [],
+            "collapsed": true,
+            "parentId": 73
+          },
+          {
+            "id": 77,
+            "text": "maxLines → int",
+            "children": [],
+            "collapsed": true,
+            "parentId": 73
+          },
+          {
+            "id": 78,
+            "text": "style → TextStyle",
+            "children": [
+              {
+                "id": 79,
+                "text": "backgroundColor → Color",
+                "children": [],
+                "collapsed": true,
+                "parentId": 78
+              },
+              {
+                "id": 80,
+                "text": "color → Color",
+                "children": [],
+                "collapsed": true,
+                "parentId": 78
+              },
+              {
+                "id": 81,
+                "text": "decoration → TextDecoration",
+                "children": [],
+                "collapsed": true,
+                "parentId": 78
+              },
+              {
+                "id": 82,
+                "text": "fontSize → double",
+                "children": [],
+                "collapsed": true,
+                "parentId": 78
+              },
+              {
+                "id": 83,
+                "text": "fontStyle → FontStyle",
+                "children": [],
+                "collapsed": true,
+                "parentId": 78
+              },
+              {
+                "id": 84,
+                "text": "fontWeight → FontWeight",
+                "children": [],
+                "collapsed": true,
+                "parentId": 78
+              },
+              {
+                "id": 85,
+                "text": "height → double",
+                "children": [],
+                "collapsed": true,
+                "parentId": 78
+              },
+              {
+                "id": 86,
+                "text": "letterSpacing → double",
+                "children": [],
+                "collapsed": true,
+                "parentId": 78
+              },
+              {
+                "id": 87,
+                "text": "wordSpacing → double",
+                "children": [],
+                "collapsed": true,
+                "parentId": 78
+              },
+              {
+                "id": 88,
+                "text": "fontFamily → String ⭐",
+                "children": [],
+                "collapsed": true,
+                "parentId": 78
+              }
+            ],
+            "collapsed": true,
+            "parentId": 73
+          }
+        ],
+        "collapsed": true,
+        "parentId": 6
+      },
+      {
+        "id": 89,
+        "text": "GestureDetector",
+        "children": [
+          {
+            "id": 90,
+            "text": "PRESS the  TEXT",
+            "children": [],
+            "collapsed": true,
+            "parentId": 89
+          }
+        ],
+        "collapsed": true,
+        "parentId": 6
+      },
+      {
+        "id": 91,
+        "text": "TextField (لعمل حقل إدخال)",
+        "children": [
+          {
+            "id": 92,
+            "text": "obscureText → bool",
+            "children": [],
+            "collapsed": true,
+            "parentId": 91
+          },
+          {
+            "id": 93,
+            "text": "keyboardType → TextInputType.",
+            "children": [],
+            "collapsed": true,
+            "parentId": 91
+          },
+          {
+            "id": 94,
+            "text": "textInputAction → TextInputAction.done",
+            "children": [],
+            "collapsed": true,
+            "parentId": 91
+          },
+          {
+            "id": 95,
+            "text": "maxLength → int ⭐",
+            "children": [],
+            "collapsed": true,
+            "parentId": 91
+          },
+          {
+            "id": 96,
+            "text": "decoration: InputDecoration",
+            "children": [
+              {
+                "id": 97,
+                "text": "hintText → String (placeholder)",
+                "children": [],
+                "collapsed": true,
+                "parentId": 96
+              },
+              {
+                "id": 98,
+                "text": "labelText → String",
+                "children": [],
+                "collapsed": true,
+                "parentId": 96
+              },
+              {
+                "id": 99,
+                "text": "labelStyle → TextStyle",
+                "children": [],
+                "collapsed": true,
+                "parentId": 96
+              },
+              {
+                "id": 100,
+                "text": "border → InputBorder",
+                "children": [],
+                "collapsed": true,
+                "parentId": 96
+              },
+              {
+                "id": 101,
+                "text": "border → OutlineInputBorder()",
+                "children": [],
+                "collapsed": true,
+                "parentId": 96
+              },
+              {
+                "id": 102,
+                "text": "icon → Widget",
+                "children": [],
+                "collapsed": true,
+                "parentId": 96
+              },
+              {
+                "id": 103,
+                "text": "prefixIcon → Widget",
+                "children": [],
+                "collapsed": true,
+                "parentId": 96
+              },
+              {
+                "id": 104,
+                "text": "suffixIcon → Widget",
+                "children": [],
+                "collapsed": true,
+                "parentId": 96
+              }
+            ],
+            "collapsed": true,
+            "parentId": 91
+          }
+        ],
+        "collapsed": true,
+        "parentId": 6
+      },
+      {
+        "id": 105,
+        "text": "Wrap",
+        "children": [
+          {
+            "id": 106,
+            "text": "children → List<Widget>",
+            "children": [],
+            "collapsed": true,
+            "parentId": 105
+          },
+          {
+            "id": 107,
+            "text": "direction → Axis.",
+            "children": [],
+            "collapsed": true,
+            "parentId": 105
+          },
+          {
+            "id": 108,
+            "text": "alignment → WrapAlignment.",
+            "children": [],
+            "collapsed": true,
+            "parentId": 105
+          },
+          {
+            "id": 109,
+            "text": "spacing → double",
+            "children": [],
+            "collapsed": true,
+            "parentId": 105
+          },
+          {
+            "id": 110,
+            "text": "runSpacing → double",
+            "children": [],
+            "collapsed": true,
+            "parentId": 105
+          }
+        ],
+        "collapsed": true,
+        "parentId": 6
+      },
+      {
+        "id": 111,
+        "text": "Divider (لعمل خط فاصل)",
+        "children": [],
+        "collapsed": true,
+        "parentId": 6
+      }
+    ],
+    "collapsed": true,
+    "parentId": null
+  },
+  {
+    "id": 112,
+    "text": "add asset",
+    "children": [
+      {
+        "id": 113,
+        "text": "font",
+        "children": [
+          {
+            "id": 114,
+            "text": "Download fonts from Google fonts",
+            "children": [],
+            "collapsed": true,
+            "parentId": 113
+          },
+          {
+            "id": 115,
+            "text": "Edit pubspec.yaml => fonts",
+            "children": [],
+            "collapsed": true,
+            "parentId": 113
+          },
+          {
+            "id": 116,
+            "text": "TextStyle(fontFamily: \"myfont\")  //how use in code",
+            "children": [],
+            "collapsed": true,
+            "parentId": 113
+          }
+        ],
+        "collapsed": true,
+        "parentId": 112
+      },
+      {
+        "id": 117,
+        "text": "Add Images",
+        "children": [
+          {
+            "id": 118,
+            "text": "Image.network",
+            "children": [
+              {
+                "id": 119,
+                "text": "\"اللينك\"",
+                "children": [],
+                "collapsed": true,
+                "parentId": 118
+              },
+              {
+                "id": 120,
+                "text": "height → double",
+                "children": [],
+                "collapsed": true,
+                "parentId": 118
+              },
+              {
+                "id": 121,
+                "text": "width → double",
+                "children": [],
+                "collapsed": true,
+                "parentId": 118
+              },
+              {
+                "id": 122,
+                "text": "fit → BoxFit.cover  // for better controle",
+                "children": [],
+                "collapsed": true,
+                "parentId": 118
+              },
+              {
+                "id": 123,
+                "text": "loadingBuilder: (context, child, progress){\n  return progress == null\n  ? child\n  : CircularProgressIndicator();\n}",
+                "children": [],
+                "collapsed": true,
+                "parentId": 118
+              }
+            ],
+            "collapsed": true,
+            "parentId": 117
+          },
+          {
+            "id": 124,
+            "text": "Image.asset",
+            "children": [
+              {
+                "id": 125,
+                "text": "⚠ Edit pubspec.yaml => assets",
+                "children": [],
+                "collapsed": true,
+                "parentId": 124
+              },
+              {
+                "id": 126,
+                "text": "\"مسار واسم الصورة\"",
+                "children": [],
+                "collapsed": true,
+                "parentId": 124
+              },
+              {
+                "id": 127,
+                "text": "height → double",
+                "children": [],
+                "collapsed": true,
+                "parentId": 124
+              },
+              {
+                "id": 128,
+                "text": "width → double",
+                "children": [],
+                "collapsed": true,
+                "parentId": 124
+              },
+              {
+                "id": 129,
+                "text": "fit → BoxFit.cover",
+                "children": [],
+                "collapsed": true,
+                "parentId": 124
+              }
+            ],
+            "collapsed": true,
+            "parentId": 117
+          },
+          {
+            "id": 130,
+            "text": "ClipRRect",
+            "children": [
+              {
+                "id": 131,
+                "text": "child: Image.asset(......)",
+                "children": [],
+                "collapsed": true,
+                "parentId": 130
+              },
+              {
+                "id": 132,
+                "text": "borderRadius: BorderRadius.circular(13)",
+                "children": [],
+                "collapsed": true,
+                "parentId": 130
+              }
+            ],
+            "collapsed": true,
+            "parentId": 117
+          },
+          {
+            "id": 133,
+            "text": "CircleAvatar (لعمل صورة دائريه)",
+            "children": [
+              {
+                "id": 134,
+                "text": "radius → double",
+                "children": [],
+                "collapsed": true,
+                "parentId": 133
+              },
+              {
+                "id": 135,
+                "text": "backgroundImage → AssetImage( \"assets/...\")",
+                "children": [],
+                "collapsed": true,
+                "parentId": 133
+              },
+              {
+                "id": 136,
+                "text": "OR",
+                "children": [],
+                "collapsed": true,
+                "parentId": 133
+              },
+              {
+                "id": 137,
+                "text": "child: ClipOval( child: Image.asset( \"مسار واسم الصورة\"))",
+                "children": [],
+                "collapsed": true,
+                "parentId": 133
+              }
+            ],
+            "collapsed": true,
+            "parentId": 117
+          },
+          {
+            "id": 138,
+            "text": "SvgPicture.asset (To add svg icon)",
+            "children": [
+              {
+                "id": 139,
+                "text": "install flutter_svg",
+                "children": [],
+                "collapsed": true,
+                "parentId": 138
+              },
+              {
+                "id": 140,
+                "text": "Edit pubspec.yaml => dependencies",
+                "children": [],
+                "collapsed": true,
+                "parentId": 138
+              },
+              {
+                "id": 141,
+                "text": "use SvgPicture.asset(\n  \"اسم ومسار الصورة\"\n  height:\n  width:\n  color:",
+                "children": [],
+                "collapsed": true,
+                "parentId": 138
+              }
+            ],
+            "collapsed": true,
+            "parentId": 117
+          }
+        ],
+        "collapsed": true,
+        "parentId": 112
+      }
+    ],
+    "collapsed": true,
+    "parentId": null
+  },
+  {
+    "id": 142,
+    "text": "route page",
+    "children": [
+      {
+        "id": 143,
+        "text": "statelessWidget to start page",
+        "children": [],
+        "collapsed": true,
+        "parentId": 142
+      },
+      {
+        "id": 144,
+        "text": "initialRoute",
+        "children": [],
+        "collapsed": true,
+        "parentId": 142
+      },
+      {
+        "id": 145,
+        "text": "routes",
+        "children": [
+          {
+            "id": 146,
+            "text": "routes: {\n  '/': (context) => Welcome(),\n  '/login': (context) => LoginForm(),\n  '/signup': (context) => SignUpPage(),\n  // esm file                    esm class\n}",
+            "children": [],
+            "collapsed": true,
+            "parentId": 145
+          }
+        ],
+        "collapsed": true,
+        "parentId": 142
+      },
+      {
+        "id": 147,
+        "text": "Navigator.pushNamed(context, '/signup');",
+        "children": [],
+        "collapsed": true,
+        "parentId": 142
+      },
+      {
+        "id": 148,
+        "text": "Navigator.pop(context, '/signup');  // delete old page",
+        "children": [],
+        "collapsed": true,
+        "parentId": 142
+      }
+    ],
+    "collapsed": true,
+    "parentId": null
+  },
+  {
+    "id": 149,
+    "text": "tool",
+    "children": [
+      {
+        "id": 150,
+        "text": "height: double.infinity  // e5er page",
+        "children": [],
+        "collapsed": true,
+        "parentId": 149
+      }
+    ],
+    "collapsed": true,
+    "parentId": null
+  },
+  {
+    "id": 151,
+    "text": "test",
+    "children": [
+      {
+        "id": 152,
+        "text": "test 1",
+        "children": [
+          {
+            "id": 153,
+            "text": "test 2",
+            "children": [
+              {
+                "id": 154,
+                "text": "New note...",
+                "children": [],
+                "collapsed": false,
+                "parentId": 153
+              }
+            ],
+            "collapsed": true,
+            "parentId": 152
+          }
+        ],
+        "collapsed": false,
+        "parentId": 151
+      }
+    ],
+    "collapsed": false,
+    "parentId": null
+  }
+]

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Super List Desktop - Hierarchical Notes</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📝</text></svg>">
+    <meta name="description" content="A powerful hierarchical note-taking application with desktop-like experience">
+    <meta name="keywords" content="notes, hierarchical, organization, productivity, workflowy">
+    <meta name="author" content="Super List Desktop">
+    <!-- Preload critical resources -->
+    <link rel="preload" href="css/style.css" as="style">
+    <link rel="preload" href="js/app.js" as="script">
+</head>
+<body>
+    <div class="titlebar">
+        <div class="titlebar-drag">
+            <span class="app-title">📝 Super List Desktop</span>
+        </div>
+        <div class="window-controls">
+            <button class="control-btn minimize" onclick="minimizeWindow()">−</button>
+            <button class="control-btn maximize" onclick="toggleMaximize()">□</button>
+            <button class="control-btn close" onclick="closeWindow()">×</button>
+        </div>
+    </div>
+
+    <div class="container">
+        <header>
+            <div class="file-info">
+                <span id="currentFile">Untitled Document</span>
+                <span id="saveStatus" class="save-status">●</span>
+            </div>
+            <div class="controls">
+                <button id="newBtn" class="btn">📄 New</button>
+                <button id="openBtn" class="btn">📁 Open</button>
+                <button id="saveBtn" class="btn">💾 Save</button>
+                <button id="saveAsBtn" class="btn">💾 Save As</button>
+                <button id="saveLocalBtn" class="btn" title="Save to browser storage">💿 Local Save</button>
+                <button id="addRootBtn" class="btn primary">➕ Add Chapter</button>
+                <div class="btn-group">
+                    <button id="exportGraphBtn" class="btn graph-btn">🕸️ Graph</button>
+                    <button id="exportMarkdownBtn" class="btn export-btn">📄 Markdown</button>
+                    <button id="exportTxtBtn" class="btn export-btn">📄 Text</button>
+                </div>
+                <div class="btn-group">
+                    <button id="expandAllBtn" class="btn expand-btn">📂 Expand All</button>
+                    <button id="collapseAllBtn" class="btn collapse-btn">📁 Collapse All</button>
+                </div>
+                <div class="btn-group">
+                    <button id="darkModeBtn" class="btn dark-mode-btn">🌙 Dark Mode</button>
+                    <button id="shortcutsBtn" class="btn shortcuts-btn">⌨️ Shortcuts</button>
+                </div>
+            </div>
+            <div class="search-container">
+                <div class="search-input-wrapper">
+                    <input type="text" id="searchInput" placeholder="🔍 Search notes..." class="search-input">
+                    <div id="searchSuggestions" class="search-suggestions" style="display: none;"></div>
+                </div>
+                <button id="searchBtn" class="btn search-btn">🔍</button>
+                <button id="clearSearchBtn" class="btn clear-btn" style="display: none;">✖</button>
+            </div>
+        </header>
+
+        <main>
+            <div id="notesList" class="notes-list">
+                <!-- Notes will be dynamically generated here -->
+            </div>
+        </main>
+
+        <footer>
+            <div class="status-bar">
+                <div class="status-left">
+                    <span id="noteCount">0 notes</span>
+                    <span id="wordCount">0 words</span>
+                    <span id="lastSaved">Never saved</span>
+                </div>
+                <div class="status-center">
+                    <span class="help-tip">💡 Files save to Downloads - move to /data folder for organization</span>
+                </div>
+                <div class="status-right">
+                    <span id="focusModeBtn" class="focus-mode-toggle" title="Focus Mode (F11)">🎯</span>
+                    <span id="connectionStatus" class="connection-status online" title="Application Status">●</span>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Hidden file inputs -->
+    <input type="file" id="openFile" accept=".json" style="display: none;">
+
+    <script src="js/utils.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
